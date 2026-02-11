@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BankAccountTests/BankApp.xUnitTests.csproj" />
+  <Project Path="BankApp/BankApp.csproj" />
+  <Project Path="BankAppNUnitTests/BankAppNUnitTests.csproj" Id="a300d30a-4c3a-4892-8463-2e054f683419" />
+</Solution>
